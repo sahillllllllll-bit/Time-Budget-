@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_list_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/widget_background">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="⏱  Activities"
+        android:textColor="#8B8FA8"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:textAllCaps="true"
+        android:letterSpacing="0.08"
+        android:layout_marginBottom="10dp" />
+
+    <!-- Row 0 -->
+    <LinearLayout android:id="@+id/row_0"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/row_background"
+        android:layout_marginBottom="4dp" android:padding="8dp">
+        <TextView android:id="@+id/row_0_name"
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:textColor="#F0F0F8"
+            android:textSize="14sp" android:textStyle="bold"
+            android:maxLines="1" android:ellipsize="end"/>
+        <TextView android:id="@+id/row_0_time"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="#F0F0F8" android:textSize="13sp"
+            android:fontFamily="monospace" android:layout_marginEnd="10dp"/>
+        <TextView android:id="@+id/row_0_play"
+            android:layout_width="36dp" android:layout_height="28dp"
+            android:text="▶" android:textColor="#0E0F14"
+            android:textSize="13sp" android:textStyle="bold" android:gravity="center"
+            android:background="@drawable/btn_background_purple"
+            android:clickable="true" android:focusable="true"/>
+    </LinearLayout>
+
+    <!-- Row 1 -->
+    <LinearLayout android:id="@+id/row_1"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/row_background"
+        android:layout_marginBottom="4dp" android:padding="8dp">
+        <TextView android:id="@+id/row_1_name"
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:textColor="#F0F0F8"
+            android:textSize="14sp" android:textStyle="bold"
+            android:maxLines="1" android:ellipsize="end"/>
+        <TextView android:id="@+id/row_1_time"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="#F0F0F8" android:textSize="13sp"
+            android:fontFamily="monospace" android:layout_marginEnd="10dp"/>
+        <TextView android:id="@+id/row_1_play"
+            android:layout_width="36dp" android:layout_height="28dp"
+            android:text="▶" android:textColor="#0E0F14"
+            android:textSize="13sp" android:textStyle="bold" android:gravity="center"
+            android:background="@drawable/btn_background_purple"
+            android:clickable="true" android:focusable="true"/>
+    </LinearLayout>
+
+    <!-- Row 2 -->
+    <LinearLayout android:id="@+id/row_2"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/row_background"
+        android:layout_marginBottom="4dp" android:padding="8dp">
+        <TextView android:id="@+id/row_2_name"
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:textColor="#F0F0F8"
+            android:textSize="14sp" android:textStyle="bold"
+            android:maxLines="1" android:ellipsize="end"/>
+        <TextView android:id="@+id/row_2_time"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="#F0F0F8" android:textSize="13sp"
+            android:fontFamily="monospace" android:layout_marginEnd="10dp"/>
+        <TextView android:id="@+id/row_2_play"
+            android:layout_width="36dp" android:layout_height="28dp"
+            android:text="▶" android:textColor="#0E0F14"
+            android:textSize="13sp" android:textStyle="bold" android:gravity="center"
+            android:background="@drawable/btn_background_purple"
+            android:clickable="true" android:focusable="true"/>
+    </LinearLayout>
+
+    <!-- Row 3 -->
+    <LinearLayout android:id="@+id/row_3"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/row_background"
+        android:layout_marginBottom="4dp" android:padding="8dp">
+        <TextView android:id="@+id/row_3_name"
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:textColor="#F0F0F8"
+            android:textSize="14sp" android:textStyle="bold"
+            android:maxLines="1" android:ellipsize="end"/>
+        <TextView android:id="@+id/row_3_time"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="#F0F0F8" android:textSize="13sp"
+            android:fontFamily="monospace" android:layout_marginEnd="10dp"/>
+        <TextView android:id="@+id/row_3_play"
+            android:layout_width="36dp" android:layout_height="28dp"
+            android:text="▶" android:textColor="#0E0F14"
+            android:textSize="13sp" android:textStyle="bold" android:gravity="center"
+            android:background="@drawable/btn_background_purple"
+            android:clickable="true" android:focusable="true"/>
+    </LinearLayout>
+
+    <!-- Row 4 -->
+    <LinearLayout android:id="@+id/row_4"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/row_background"
+        android:layout_marginBottom="4dp" android:padding="8dp">
+        <TextView android:id="@+id/row_4_name"
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:textColor="#F0F0F8"
+            android:textSize="14sp" android:textStyle="bold"
+            android:maxLines="1" android:ellipsize="end"/>
+        <TextView android:id="@+id/row_4_time"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="#F0F0F8" android:textSize="13sp"
+            android:fontFamily="monospace" android:layout_marginEnd="10dp"/>
+        <TextView android:id="@+id/row_4_play"
+            android:layout_width="36dp" android:layout_height="28dp"
+            android:text="▶" android:textColor="#0E0F14"
+            android:textSize="13sp" android:textStyle="bold" android:gravity="center"
+            android:background="@drawable/btn_background_purple"
+            android:clickable="true" android:focusable="true"/>
+    </LinearLayout>
+
+    <!-- Row 5 -->
+    <LinearLayout android:id="@+id/row_5"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/row_background"
+        android:padding="8dp">
+        <TextView android:id="@+id/row_5_name"
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:textColor="#F0F0F8"
+            android:textSize="14sp" android:textStyle="bold"
+            android:maxLines="1" android:ellipsize="end"/>
+        <TextView android:id="@+id/row_5_time"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="#F0F0F8" android:textSize="13sp"
+            android:fontFamily="monospace" android:layout_marginEnd="10dp"/>
+        <TextView android:id="@+id/row_5_play"
+            android:layout_width="36dp" android:layout_height="28dp"
+            android:text="▶" android:textColor="#0E0F14"
+            android:textSize="13sp" android:textStyle="bold" android:gravity="center"
+            android:background="@drawable/btn_background_purple"
+            android:clickable="true" android:focusable="true"/>
+    </LinearLayout>
+
+</LinearLayout>
